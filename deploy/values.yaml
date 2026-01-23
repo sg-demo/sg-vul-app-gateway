@@ -1,0 +1,4 @@
+image:
+  repository: registry.sg-vul-app.example/gateway
+  tag: "2.5.0"
+replicaCount: 2
