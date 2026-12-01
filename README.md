@@ -14,3 +14,7 @@ docker build -t gateway .
 ## Local development
 
 Use `Dockerfile.dev` (or the devcontainer) for a hot-reload JVM with a debug port on 5005.
+
+## Operations
+
+Helm values live in `deploy/values.yaml`. Page `team-platform` for incidents.
